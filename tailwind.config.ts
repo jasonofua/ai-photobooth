@@ -8,9 +8,9 @@ const config: Config = {
   ],
   theme: {
     extend: {
-      colors: {
-        background: "var(--background)",
-        foreground: "var(--foreground)",
+      animation: {
+        float: "float 20s ease-in-out infinite",
+        "float-reverse": "float-reverse 25s ease-in-out infinite",
       },
     },
   },
